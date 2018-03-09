@@ -1,1 +1,1 @@
-* [Ícones Font Awesome](https://fontawesome.com/v4.7.0/icons/)
+* [Ícones Font Awesome v4.7.0](https://fontawesome.com/v4.7.0/icons/)
